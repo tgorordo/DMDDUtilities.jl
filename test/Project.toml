@@ -1,0 +1,10 @@
+[deps]
+Aqua = "4c88cf16-eb10-579e-8560-4a9242c79595"
+BenchmarkTools = "6e4b80f9-dd63-53aa-95a3-0cdb28fa8baf"
+DMDDUtilities = "24dfba4b-91bc-458b-b132-ed3b28a46941"
+IsotopeTable = "301f09c9-9f3f-4b04-816f-ee47ab44b8cb"
+JuliaFormatter = "98e50ef6-434e-11e9-1051-2b60c6c9e899"
+Measurements = "eff96d63-e80a-5855-80a2-b1b0885c5ab7"
+NaturallyUnitful = "872cf16e-200e-11e9-2cdf-8bb39cfbec41"
+StandardHaloModelsPP = "07c4977f-5c59-425b-91c9-86b625963413"
+Test = "8dfed614-e22c-5e08-85e1-65c5234f0b40"

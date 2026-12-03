@@ -1,0 +1,16 @@
+Manifest.toml
+
+docs/build/*
+docs/pdf/*
+docs/html/*
+
+# Asymptote output, regenerated from the tracked .asy sources by docs/make.jl
+docs/src/figs/*.pdf
+
+# Nix / direnv
+result
+result-*
+.direnv/
+
+# Disk caches (DMDDUtilities.cachedir() defaults to _cache next to the active project)
+_cache/

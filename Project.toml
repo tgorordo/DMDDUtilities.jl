@@ -1,0 +1,37 @@
+name = "DMDDUtilities"
+uuid = "24dfba4b-91bc-458b-b132-ed3b28a46941"
+version = "1.0.0-DEV"
+authors = ["Thomas (Tom) C. Gorordo <tgorordo@proton.me>"]
+
+[workspace]
+projects = ["test"]
+
+[deps]
+Integrals = "de52edbc-65ea-441a-8357-d3a637375a31"
+IsotopeTable = "301f09c9-9f3f-4b04-816f-ee47ab44b8cb"
+JLD2 = "033835bb-8acc-5ee8-8aae-3f567f8a3819"
+LinearAlgebra = "37e2e46d-f89d-539d-b4ee-838fcccc9c8e"
+MacroTools = "1914dd2f-81c6-5fcd-8719-6d5c9610ff09"
+Measurements = "eff96d63-e80a-5855-80a2-b1b0885c5ab7"
+NaturallyUnitful = "872cf16e-200e-11e9-2cdf-8bb39cfbec41"
+PhysicalConstants = "5ad8b20f-a522-5ce9-bfc9-ddf1d5bda6ab"
+SHA = "ea8e919c-243c-51af-8825-aaa63cd721ce"
+StandardHaloModelsPP = "07c4977f-5c59-425b-91c9-86b625963413"
+StaticArrays = "90137ffa-7385-5640-81b9-e52037218182"
+
+[sources]
+StandardHaloModelsPP = {rev = "main", url = "https://github.com/tgorordo/StandardHaloModelsPP.jl"}
+
+[compat]
+Integrals = "5.5"
+IsotopeTable = "0.2"
+JLD2 = "0.5, 0.6"
+LinearAlgebra = "1"
+MacroTools = "0.5"
+Measurements = "2.5"
+NaturallyUnitful = "1"
+PhysicalConstants = "0.2.5"
+SHA = "0.7, 1"
+StandardHaloModelsPP = "1"
+StaticArrays = "1.9"
+julia = "1.12"
